@@ -8,9 +8,9 @@ ADMIN_EMAIL = "admin@app.com"
 ADMIN_PASSWORD = "Admin@123"
 
 [[d1_databases]]
-binding = "DB"
-database_name = "appdb"
-database_id = "e6f53208-35a6-48a4-bdf0-2b43c2c61fc6"
+binding = "rminds"
+database_name = "rminds"
+database_id = "76f26bb1-47be-4b62-b12e-6d2f7b61a978"
 
 [[r2_buckets]]
 binding = "PORTFOLIO_BUCKET"
